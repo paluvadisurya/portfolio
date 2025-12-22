@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { ThemeProvider } from "@/components/theme-provider";
 import { ReloadRedirect } from "@/components/reload-redirect";
 import { BackToTop } from "@/components/back-to-top";
@@ -50,6 +51,7 @@ export default function RootLayout({
           {children}
           <BackToTop />
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
